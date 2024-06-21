@@ -1,5 +1,6 @@
 .env
 .envrc
+shell/tmp/*
 
 cloud_formation/**/*.zip
 
